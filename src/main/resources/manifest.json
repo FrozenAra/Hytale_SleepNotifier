@@ -1,0 +1,22 @@
+{
+    "Group": "com.frozenara",
+    "Name": "SleepNotifier",
+    "Version": "1.0.0",
+    "Description": "Broadcasts a message to every player on a world when sleep is allowed.",
+    "Authors": [
+        {
+            "Name": "FrozenAra"
+        }
+    ],
+    "Website": "",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "com.frozenara.sleepnotifier.SleepNotifier",
+    "IncludesAssetPack": false
+}
